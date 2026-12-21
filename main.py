@@ -53,3 +53,5 @@ def delete_user(user_id: int):
             users.pop(i)
             return
     raise HTTPException(status_code=404, detail="User not found")
+
+    # Это тестовое изменение для проверки git
